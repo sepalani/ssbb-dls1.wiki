@@ -47,14 +47,14 @@ TODO
 00 00 00 14 - Section offset
 00 00 00 83 - Section size
 ---
-2a 62 e2 52 - ???
+2a 62 e2 52 - CRC32
 --- Data Section 
 00 00 00 00 
 00 00 00 00
 00 00 00 00
 00 00 00 00
 ---
-a0 be 85 e1 - CRC32 (replaced w/ 0xDEADBEEF during calculation)
+a0 be 85 e1 - Data Section CRC32 (replaced w/ 0xDEADBEEF during calculation)
 00 00 00 db
 00 00 00 63
 00 00 00 63
