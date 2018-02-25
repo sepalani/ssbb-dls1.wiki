@@ -21,9 +21,12 @@ TODO
 | 0x90_16_dd_cf | 0x04 | Set WatchEnd                       |
 | 0x90_16_dd_d3 | 0x04 | Set DelivStart                     |
 | 0x90_16_dd_d7 | 0x04 | Set DelivEnd                       |
+| 0x90_16_dd_df | 0x04 | Set LastDownload                   |
+| 0x90_16_dd_e3 | 0x04 | Set TimeStampFileSetting           |
+| 0x90_16_dd_e7 | 0x08 | Set TimeStampFileDeliv             |
 | 0x90_16_dd_ef | 0x01 | Set UploadSizeLimit                |
 | 0x90_16_dd_f0 | 0x08 | Set EnableUploadCharacter          |
-| 0x90_16_dd_f8 | 0x08 | Set EnableUploadCharacter          |
+| 0x90_16_dd_f8 | 0x08 | Set EnableUploadStage              |
 | 0x90_16_de_00 | .... | Misc.                              |
 
 
